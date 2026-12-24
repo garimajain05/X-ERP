@@ -1,0 +1,99 @@
+{
+  "source": "data/incident_event_log.csv",
+  "bytes": 46212397,
+  "sha256": "fd184bbfd62329cfe093e99da2ea7071905f2ead91900b448eb2635870821bef",
+  "events": 141712,
+  "columns": 36,
+  "exact_duplicate_rows": 0,
+  "incidents": 24918,
+  "raw_reopen_positives": 275,
+  "closed_incidents": 24918,
+  "intake_date_range": [
+    "2016-02-29 01:16:00",
+    "2017-02-16 14:17:00"
+  ],
+  "eligible": 22742,
+  "positive": 271,
+  "additional_reassignment_positive": 5053,
+  "month_counts": {
+    "2016-02": {
+      "cases": 187,
+      "positive": 3,
+      "additional_reassignments": 27
+    },
+    "2016-03": {
+      "cases": 7820,
+      "positive": 128,
+      "additional_reassignments": 2399
+    },
+    "2016-04": {
+      "cases": 7346,
+      "positive": 69,
+      "additional_reassignments": 1353
+    },
+    "2016-05": {
+      "cases": 7118,
+      "positive": 67,
+      "additional_reassignments": 1219
+    },
+    "2016-06": {
+      "cases": 4,
+      "positive": 0,
+      "additional_reassignments": 2
+    },
+    "2016-07": {
+      "cases": 14,
+      "positive": 1,
+      "additional_reassignments": 5
+    },
+    "2016-08": {
+      "cases": 14,
+      "positive": 0,
+      "additional_reassignments": 4
+    },
+    "2016-09": {
+      "cases": 12,
+      "positive": 0,
+      "additional_reassignments": 1
+    },
+    "2016-10": {
+      "cases": 16,
+      "positive": 1,
+      "additional_reassignments": 7
+    },
+    "2016-11": {
+      "cases": 26,
+      "positive": 0,
+      "additional_reassignments": 4
+    },
+    "2016-12": {
+      "cases": 37,
+      "positive": 0,
+      "additional_reassignments": 5
+    },
+    "2017-01": {
+      "cases": 93,
+      "positive": 2,
+      "additional_reassignments": 22
+    },
+    "2017-02": {
+      "cases": 55,
+      "positive": 0,
+      "additional_reassignments": 5
+    }
+  },
+  "intake_missing": {
+    "category": 39,
+    "subcategory": 69,
+    "contact_type": 0,
+    "urgency": 0,
+    "impact": 0,
+    "priority": 0
+  },
+  "provisional_test": {
+    "start": "2016-05-16 16:38:00",
+    "cases": 3413,
+    "positives": 34,
+    "additional_reassignment_positives": 572
+  }
+}

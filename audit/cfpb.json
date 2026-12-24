@@ -1,0 +1,704 @@
+{
+  "source": "https://huggingface.co/datasets/BEE-spoke-data/consumer-finance-complaints",
+  "revision": "088cc7308d4afc2a880f2329d08e2f7a09188ec6",
+  "configuration": "default",
+  "split": "train",
+  "files": [
+    {
+      "file": "train-00000-of-00007.parquet",
+      "rows": 672512,
+      "bytes": 126296039,
+      "sha256": "bad016db2efa6569a4b2f841b37f89d223eb6105ee98919bcdbc0f2a1e0a1857",
+      "fields": [
+        "Date received",
+        "Product",
+        "Sub-product",
+        "Issue",
+        "Sub-issue",
+        "Consumer complaint narrative",
+        "Company public response",
+        "Company",
+        "State",
+        "ZIP code",
+        "Tags",
+        "Consumer consent provided?",
+        "Submitted via",
+        "Date sent to company",
+        "Company response to consumer",
+        "Timely response?",
+        "Consumer disputed?",
+        "Complaint ID"
+      ]
+    },
+    {
+      "file": "train-00001-of-00007.parquet",
+      "rows": 672512,
+      "bytes": 151263453,
+      "sha256": "615a26b0c280f2b646f5e06995b7e2694a064d84244979df6107b19f016f8448",
+      "fields": [
+        "Date received",
+        "Product",
+        "Sub-product",
+        "Issue",
+        "Sub-issue",
+        "Consumer complaint narrative",
+        "Company public response",
+        "Company",
+        "State",
+        "ZIP code",
+        "Tags",
+        "Consumer consent provided?",
+        "Submitted via",
+        "Date sent to company",
+        "Company response to consumer",
+        "Timely response?",
+        "Consumer disputed?",
+        "Complaint ID"
+      ]
+    },
+    {
+      "file": "train-00002-of-00007.parquet",
+      "rows": 672511,
+      "bytes": 163706331,
+      "sha256": "1b0745b94c2cead517922b497a9c275e503d0591e25a79cad704d0b5145b9992",
+      "fields": [
+        "Date received",
+        "Product",
+        "Sub-product",
+        "Issue",
+        "Sub-issue",
+        "Consumer complaint narrative",
+        "Company public response",
+        "Company",
+        "State",
+        "ZIP code",
+        "Tags",
+        "Consumer consent provided?",
+        "Submitted via",
+        "Date sent to company",
+        "Company response to consumer",
+        "Timely response?",
+        "Consumer disputed?",
+        "Complaint ID"
+      ]
+    },
+    {
+      "file": "train-00003-of-00007.parquet",
+      "rows": 672511,
+      "bytes": 158697178,
+      "sha256": "2eb58b79ca49ff26a6c871616764a5189e2c57f5e928022c4efaf9b611c40d1a",
+      "fields": [
+        "Date received",
+        "Product",
+        "Sub-product",
+        "Issue",
+        "Sub-issue",
+        "Consumer complaint narrative",
+        "Company public response",
+        "Company",
+        "State",
+        "ZIP code",
+        "Tags",
+        "Consumer consent provided?",
+        "Submitted via",
+        "Date sent to company",
+        "Company response to consumer",
+        "Timely response?",
+        "Consumer disputed?",
+        "Complaint ID"
+      ]
+    },
+    {
+      "file": "train-00004-of-00007.parquet",
+      "rows": 672511,
+      "bytes": 176603799,
+      "sha256": "5837195ef17daa83ee04918d4e673be4defabd3fc11ea2edb105c639433a17d2",
+      "fields": [
+        "Date received",
+        "Product",
+        "Sub-product",
+        "Issue",
+        "Sub-issue",
+        "Consumer complaint narrative",
+        "Company public response",
+        "Company",
+        "State",
+        "ZIP code",
+        "Tags",
+        "Consumer consent provided?",
+        "Submitted via",
+        "Date sent to company",
+        "Company response to consumer",
+        "Timely response?",
+        "Consumer disputed?",
+        "Complaint ID"
+      ]
+    },
+    {
+      "file": "train-00005-of-00007.parquet",
+      "rows": 672511,
+      "bytes": 174401812,
+      "sha256": "c24551f1a17567a389f89fae0ce75b05fd6eb65b26186df5b1576c0ec08849b1",
+      "fields": [
+        "Date received",
+        "Product",
+        "Sub-product",
+        "Issue",
+        "Sub-issue",
+        "Consumer complaint narrative",
+        "Company public response",
+        "Company",
+        "State",
+        "ZIP code",
+        "Tags",
+        "Consumer consent provided?",
+        "Submitted via",
+        "Date sent to company",
+        "Company response to consumer",
+        "Timely response?",
+        "Consumer disputed?",
+        "Complaint ID"
+      ]
+    },
+    {
+      "file": "train-00006-of-00007.parquet",
+      "rows": 672511,
+      "bytes": 110520071,
+      "sha256": "54f96635cef461f373eaab7fdab04b03fcea86e4d87420ba4ed01b5a8ee23e1d",
+      "fields": [
+        "Date received",
+        "Product",
+        "Sub-product",
+        "Issue",
+        "Sub-issue",
+        "Consumer complaint narrative",
+        "Company public response",
+        "Company",
+        "State",
+        "ZIP code",
+        "Tags",
+        "Consumer consent provided?",
+        "Submitted via",
+        "Date sent to company",
+        "Company response to consumer",
+        "Timely response?",
+        "Consumer disputed?",
+        "Complaint ID"
+      ]
+    }
+  ],
+  "rows": 4707579,
+  "unique_nonnull_ids": 4707579,
+  "missing_ids": 0,
+  "repeated_ids": 0,
+  "label_counts": {
+    "missing_or_other": 3939263,
+    "no": 619938,
+    "yes": 148378
+  },
+  "invalid_labeled_dates_after_id_check": 7052,
+  "cohorts_by_buffer_days": {
+    "30": {
+      "exclusive_cutoff": "2017-03-25",
+      "eligible": 742266,
+      "positive": 145369,
+      "negative": 596897,
+      "narrative_present": 155692,
+      "text_positive": 34966,
+      "provisional_test": {
+        "start": "2016-09-20 00:00:00",
+        "cases": 111603,
+        "positives": 18604,
+        "narrative_present": 47504,
+        "text_positive": 9722
+      }
+    },
+    "60": {
+      "exclusive_cutoff": "2017-02-23",
+      "eligible": 722072,
+      "positive": 142489,
+      "negative": 579583,
+      "narrative_present": 147267,
+      "text_positive": 33489,
+      "provisional_test": {
+        "start": "2016-08-18 00:00:00",
+        "cases": 108715,
+        "positives": 18904,
+        "narrative_present": 46208,
+        "text_positive": 9895
+      }
+    },
+    "90": {
+      "exclusive_cutoff": "2017-01-24",
+      "eligible": 701069,
+      "positive": 139068,
+      "negative": 562001,
+      "narrative_present": 138285,
+      "text_positive": 31679,
+      "provisional_test": {
+        "start": "2016-07-18 00:00:00",
+        "cases": 105418,
+        "positives": 18567,
+        "narrative_present": 44444,
+        "text_positive": 9692
+      },
+      "month_counts": {
+        "2011-12": {
+          "cases": 2319,
+          "positive": 525,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2012-01": {
+          "cases": 2691,
+          "positive": 718,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2012-02": {
+          "cases": 3225,
+          "positive": 812,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2012-03": {
+          "cases": 6037,
+          "positive": 1393,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2012-04": {
+          "cases": 5655,
+          "positive": 1331,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2012-05": {
+          "cases": 6580,
+          "positive": 1430,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2012-06": {
+          "cases": 8378,
+          "positive": 1762,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2012-07": {
+          "cases": 6671,
+          "positive": 1706,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2012-08": {
+          "cases": 7518,
+          "positive": 1764,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2012-09": {
+          "cases": 5761,
+          "positive": 1331,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2012-10": {
+          "cases": 6698,
+          "positive": 1539,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2012-11": {
+          "cases": 6241,
+          "positive": 1274,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2012-12": {
+          "cases": 5942,
+          "positive": 1181,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2013-01": {
+          "cases": 8928,
+          "positive": 1669,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2013-02": {
+          "cases": 7494,
+          "positive": 1470,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2013-03": {
+          "cases": 8241,
+          "positive": 1627,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2013-04": {
+          "cases": 8715,
+          "positive": 1784,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2013-05": {
+          "cases": 8025,
+          "positive": 1775,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2013-06": {
+          "cases": 7683,
+          "positive": 1873,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2013-07": {
+          "cases": 9223,
+          "positive": 2215,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2013-08": {
+          "cases": 10159,
+          "positive": 2267,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2013-09": {
+          "cases": 9567,
+          "positive": 1950,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2013-10": {
+          "cases": 9374,
+          "positive": 1916,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2013-11": {
+          "cases": 8740,
+          "positive": 1648,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2013-12": {
+          "cases": 8313,
+          "positive": 1637,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2014-01": {
+          "cases": 11132,
+          "positive": 2148,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2014-02": {
+          "cases": 12506,
+          "positive": 2260,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2014-03": {
+          "cases": 12599,
+          "positive": 2303,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2014-04": {
+          "cases": 13009,
+          "positive": 2349,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2014-05": {
+          "cases": 12238,
+          "positive": 2215,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2014-06": {
+          "cases": 12702,
+          "positive": 2433,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2014-07": {
+          "cases": 13549,
+          "positive": 2604,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2014-08": {
+          "cases": 12808,
+          "positive": 2541,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2014-09": {
+          "cases": 12091,
+          "positive": 2573,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2014-10": {
+          "cases": 13413,
+          "positive": 2815,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2014-11": {
+          "cases": 11218,
+          "positive": 2252,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2014-12": {
+          "cases": 12268,
+          "positive": 2447,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2015-01": {
+          "cases": 12445,
+          "positive": 2667,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2015-02": {
+          "cases": 12402,
+          "positive": 2522,
+          "narrative_present": 0,
+          "text_positive": 0
+        },
+        "2015-03": {
+          "cases": 14628,
+          "positive": 3127,
+          "narrative_present": 2029,
+          "text_positive": 508
+        },
+        "2015-04": {
+          "cases": 13836,
+          "positive": 2929,
+          "narrative_present": 5411,
+          "text_positive": 1325
+        },
+        "2015-05": {
+          "cases": 13795,
+          "positive": 2981,
+          "narrative_present": 5583,
+          "text_positive": 1401
+        },
+        "2015-06": {
+          "cases": 14559,
+          "positive": 3218,
+          "narrative_present": 5863,
+          "text_positive": 1505
+        },
+        "2015-07": {
+          "cases": 15913,
+          "positive": 3288,
+          "narrative_present": 6662,
+          "text_positive": 1567
+        },
+        "2015-08": {
+          "cases": 15005,
+          "positive": 2913,
+          "narrative_present": 6362,
+          "text_positive": 1460
+        },
+        "2015-09": {
+          "cases": 15231,
+          "positive": 2951,
+          "narrative_present": 5904,
+          "text_positive": 1377
+        },
+        "2015-10": {
+          "cases": 14276,
+          "positive": 2766,
+          "narrative_present": 5851,
+          "text_positive": 1343
+        },
+        "2015-11": {
+          "cases": 13363,
+          "positive": 2541,
+          "narrative_present": 5523,
+          "text_positive": 1182
+        },
+        "2015-12": {
+          "cases": 13168,
+          "positive": 2455,
+          "narrative_present": 5219,
+          "text_positive": 1167
+        },
+        "2016-01": {
+          "cases": 13407,
+          "positive": 2560,
+          "narrative_present": 5539,
+          "text_positive": 1303
+        },
+        "2016-02": {
+          "cases": 14506,
+          "positive": 2700,
+          "narrative_present": 5626,
+          "text_positive": 1298
+        },
+        "2016-03": {
+          "cases": 16518,
+          "positive": 3114,
+          "narrative_present": 6420,
+          "text_positive": 1451
+        },
+        "2016-04": {
+          "cases": 15596,
+          "positive": 2946,
+          "narrative_present": 6150,
+          "text_positive": 1466
+        },
+        "2016-05": {
+          "cases": 15083,
+          "positive": 2893,
+          "narrative_present": 6150,
+          "text_positive": 1473
+        },
+        "2016-06": {
+          "cases": 16150,
+          "positive": 2985,
+          "narrative_present": 6244,
+          "text_positive": 1414
+        },
+        "2016-07": {
+          "cases": 15665,
+          "positive": 2747,
+          "narrative_present": 6425,
+          "text_positive": 1456
+        },
+        "2016-08": {
+          "cases": 17535,
+          "positive": 3105,
+          "narrative_present": 7135,
+          "text_positive": 1591
+        },
+        "2016-09": {
+          "cases": 17638,
+          "positive": 3226,
+          "narrative_present": 7387,
+          "text_positive": 1700
+        },
+        "2016-10": {
+          "cases": 17791,
+          "positive": 3159,
+          "narrative_present": 7519,
+          "text_positive": 1616
+        },
+        "2016-11": {
+          "cases": 15763,
+          "positive": 2546,
+          "narrative_present": 6366,
+          "text_positive": 1277
+        },
+        "2016-12": {
+          "cases": 15674,
+          "positive": 2837,
+          "narrative_present": 6652,
+          "text_positive": 1484
+        },
+        "2017-01": {
+          "cases": 13411,
+          "positive": 2355,
+          "narrative_present": 6265,
+          "text_positive": 1315
+        }
+      },
+      "Product_counts": {
+        "Bank account or service": {
+          "cases": 80060,
+          "positive": 15291,
+          "narrative_present": 12806,
+          "text_positive": 2826
+        },
+        "Consumer Loan": {
+          "cases": 28386,
+          "positive": 6295,
+          "narrative_present": 7905,
+          "text_positive": 1929
+        },
+        "Credit card": {
+          "cases": 82116,
+          "positive": 17156,
+          "narrative_present": 16280,
+          "text_positive": 3841
+        },
+        "Credit reporting": {
+          "cases": 124626,
+          "positive": 20128,
+          "narrative_present": 26377,
+          "text_positive": 5732
+        },
+        "Debt collection": {
+          "cases": 130382,
+          "positive": 23428,
+          "narrative_present": 34138,
+          "text_positive": 7389
+        },
+        "Money transfers": {
+          "cases": 4903,
+          "positive": 710,
+          "narrative_present": 1310,
+          "text_positive": 260
+        },
+        "Mortgage": {
+          "cases": 215921,
+          "positive": 49749,
+          "narrative_present": 28936,
+          "text_positive": 7658
+        },
+        "Other financial service": {
+          "cases": 907,
+          "positive": 178,
+          "narrative_present": 235,
+          "text_positive": 56
+        },
+        "Payday loan": {
+          "cases": 5090,
+          "positive": 752,
+          "narrative_present": 1515,
+          "text_positive": 221
+        },
+        "Prepaid card": {
+          "cases": 3432,
+          "positive": 498,
+          "narrative_present": 1291,
+          "text_positive": 195
+        },
+        "Student loan": {
+          "cases": 25230,
+          "positive": 4874,
+          "narrative_present": 7478,
+          "text_positive": 1565
+        },
+        "Virtual currency": {
+          "cases": 16,
+          "positive": 9,
+          "narrative_present": 14,
+          "text_positive": 7
+        }
+      },
+      "date_range": [
+        "2011-12-01",
+        "2017-01-23"
+      ],
+      "input_missing": {
+        "Product": 0,
+        "Issue": 0,
+        "Submitted via": 0
+      }
+    }
+  }
+}
